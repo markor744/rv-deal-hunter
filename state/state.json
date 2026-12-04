@@ -13,7 +13,7 @@
   "imoova": 0
  },
  "last_checkin": null,
- "last_run": "2026-12-03T10:58:20-07:00",
+ "last_run": "2026-12-04T14:56:59-07:00",
  "season_sent": {},
  "seen": {
   "CD-east-to-west-spring-special": {
@@ -843,6 +843,222 @@
    "tier": "now",
    "when": "Pick up by Dec 17",
    "why": ""
+  },
+  "RLC132880": {
+   "allin_high": 553.34224,
+   "allin_low": 433.34223999999995,
+   "company": "Imoova",
+   "cost": {
+    "cpn": 35.0,
+    "dc": "free",
+    "dp": 2,
+    "fuel": 134.82,
+    "n": 5,
+    "paid": {
+     "campgrounds": 5,
+     "free": 1,
+     "mix": 3
+    },
+    "rv": 143.52,
+    "th": 120,
+    "tl": 60
+   },
+   "currency": "USD",
+   "destination": "Portland",
+   "first_seen": "2026-12-04",
+   "last_day": "2027-01-29",
+   "leg": "Amtrak Cascades train or bus, about 8 h",
+   "leg_cost": "$60-120",
+   "nights": 5,
+   "origin": "Seattle",
+   "pickup": "3 Dec - 29 Jan 27",
+   "rate": 1.0,
+   "route": "Seattle to Portland",
+   "score": 96,
+   "texted": true,
+   "tier": "now",
+   "when": "Pick up by Jan 29",
+   "why": ""
+  },
+  "RLC132881": {
+   "allin_high": 1998.26772,
+   "allin_low": 1588.26772,
+   "company": "Imoova",
+   "cost": {
+    "cpn": 35.0,
+    "dc": "free",
+    "dp": 2,
+    "fuel": 946.99,
+    "n": 7,
+    "paid": {
+     "campgrounds": 7,
+     "free": 1,
+     "mix": 4
+    },
+    "rv": 146.28,
+    "th": 435,
+    "tl": 230
+   },
+   "currency": "USD",
+   "destination": "Denver",
+   "first_seen": "2026-12-04",
+   "last_day": "2027-01-25",
+   "leg": "Flight DEN to YVR",
+   "leg_cost": "$230-440",
+   "nights": 7,
+   "origin": "Seattle",
+   "pickup": "3 Dec - 25 Jan 27",
+   "rate": 1.0,
+   "route": "Seattle to Denver",
+   "score": 42,
+   "texted": false,
+   "tier": "digest",
+   "when": "Pick up by Jan 25",
+   "why": "Costs ~$256 a night all-in \u00b7 winter mountain passes"
+  },
+  "RLC132882": {
+   "allin_high": 1731.9474799999998,
+   "allin_low": 1271.9474799999998,
+   "company": "Imoova",
+   "cost": {
+    "cpn": 35.0,
+    "dc": "free",
+    "dp": 2,
+    "fuel": 512.05,
+    "n": 6,
+    "paid": {
+     "campgrounds": 6,
+     "free": 1,
+     "mix": 3
+    },
+    "rv": 144.9,
+    "th": 520,
+    "tl": 290
+   },
+   "currency": "USD",
+   "destination": "Bozeman",
+   "first_seen": "2026-12-04",
+   "last_day": "2027-01-27",
+   "leg": "Flight BZN to YVR",
+   "leg_cost": "$290-520",
+   "nights": 6,
+   "origin": "Seattle",
+   "pickup": "3 Dec - 27 Jan 27",
+   "rate": 1.0,
+   "route": "Seattle to Bozeman",
+   "score": 54,
+   "texted": false,
+   "tier": "digest",
+   "when": "Pick up by Jan 27",
+   "why": "Costs ~$250 a night all-in \u00b7 winter mountain passes"
+  },
+  "RLC132883": {
+   "allin_high": 551.96224,
+   "allin_low": 431.96223999999995,
+   "company": "Imoova",
+   "cost": {
+    "cpn": 35.0,
+    "dc": "free",
+    "dp": 2,
+    "fuel": 134.82,
+    "n": 4,
+    "paid": {
+     "campgrounds": 4,
+     "free": 1,
+     "mix": 2
+    },
+    "rv": 142.14,
+    "th": 120,
+    "tl": 60
+   },
+   "currency": "USD",
+   "destination": "Portland",
+   "first_seen": "2026-12-04",
+   "last_day": "2027-01-29",
+   "leg": "Amtrak Cascades train or bus, about 8 h",
+   "leg_cost": "$60-120",
+   "nights": 4,
+   "origin": "Seattle",
+   "pickup": "3 Dec - 29 Jan 27",
+   "rate": 1.0,
+   "route": "Seattle to Portland",
+   "score": 90,
+   "texted": true,
+   "tier": "now",
+   "when": "Pick up by Jan 29",
+   "why": ""
+  },
+  "RLC132884": {
+   "allin_high": 1998.26772,
+   "allin_low": 1588.26772,
+   "company": "Imoova",
+   "cost": {
+    "cpn": 35.0,
+    "dc": "free",
+    "dp": 2,
+    "fuel": 946.99,
+    "n": 7,
+    "paid": {
+     "campgrounds": 7,
+     "free": 1,
+     "mix": 4
+    },
+    "rv": 146.28,
+    "th": 435,
+    "tl": 230
+   },
+   "currency": "USD",
+   "destination": "Denver",
+   "first_seen": "2026-12-04",
+   "last_day": "2027-01-25",
+   "leg": "Flight DEN to YVR",
+   "leg_cost": "$230-440",
+   "nights": 7,
+   "origin": "Seattle",
+   "pickup": "3 Dec - 25 Jan 27",
+   "rate": 1.0,
+   "route": "Seattle to Denver",
+   "score": 42,
+   "texted": false,
+   "tier": "digest",
+   "when": "Pick up by Jan 25",
+   "why": "Costs ~$256 a night all-in \u00b7 winter mountain passes"
+  },
+  "RLC132885": {
+   "allin_high": 1733.32748,
+   "allin_low": 1273.32748,
+   "company": "Imoova",
+   "cost": {
+    "cpn": 35.0,
+    "dc": "free",
+    "dp": 2,
+    "fuel": 512.05,
+    "n": 7,
+    "paid": {
+     "campgrounds": 7,
+     "free": 1,
+     "mix": 4
+    },
+    "rv": 146.28,
+    "th": 520,
+    "tl": 290
+   },
+   "currency": "USD",
+   "destination": "Bozeman",
+   "first_seen": "2026-12-04",
+   "last_day": "2027-01-27",
+   "leg": "Flight BZN to YVR",
+   "leg_cost": "$290-520",
+   "nights": 7,
+   "origin": "Seattle",
+   "pickup": "3 Dec - 27 Jan 27",
+   "rate": 1.0,
+   "route": "Seattle to Bozeman",
+   "score": 62,
+   "texted": false,
+   "tier": "digest",
+   "when": "Pick up by Jan 27",
+   "why": "Costs ~$215 a night all-in \u00b7 winter mountain passes"
   }
  },
  "site_checks": {
@@ -905,6 +1121,12 @@
    "canadream_elmonte": 1,
    "fraserway": 1,
    "imoova": 1
+  },
+  "2026-12-04": {
+   "canadream": 1,
+   "canadream_elmonte": 1,
+   "fraserway": 1,
+   "imoova": 1
   }
  },
  "slots_done": {
@@ -934,16 +1156,21 @@
   ],
   "2026-12-03": [
    "daily"
+  ],
+  "2026-12-04": [
+   "daily"
   ]
  },
  "texted_twins": {
   "CanaDream + El Monte RV|Vancouver|Seattle|2026-10-30": "2026-11-22",
   "Imoova|Seattle|Portland|2026-10-16": "2026-11-22",
+  "Imoova|Seattle|Portland|2026-12-03": "2026-12-04",
   "Imoova|Vancouver|Portland|2026-12-01": "2026-12-03"
  },
  "texts": {
   "2026-11-22": 3,
-  "2026-12-03": 1
+  "2026-12-03": 1,
+  "2026-12-04": 1
  },
  "welcomed": {}
 }
