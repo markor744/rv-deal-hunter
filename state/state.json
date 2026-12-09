@@ -13,7 +13,7 @@
   "imoova": 0
  },
  "last_checkin": null,
- "last_run": "2026-12-07T21:53:42-07:00",
+ "last_run": "2026-12-08T17:38:54-07:00",
  "season_sent": {},
  "seen": {
   "CD-east-to-west-spring-special": {
@@ -1132,6 +1132,222 @@
    "tier": "digest",
    "when": "Pick up by Jan 27",
    "why": "Costs ~$215 a night all-in \u00b7 winter mountain passes"
+  },
+  "RLC133356": {
+   "allin_high": 2633.4,
+   "allin_low": 2213.4,
+   "company": "Imoova",
+   "cost": {
+    "cpn": 35.0,
+    "dc": "free",
+    "dp": 2,
+    "fuel": 1744.4,
+    "n": 5,
+    "paid": {
+     "campgrounds": 5,
+     "free": 1,
+     "mix": 3
+    },
+    "rv": 54.0,
+    "th": 400,
+    "tl": 190
+   },
+   "currency": "CAD",
+   "destination": "Vancouver",
+   "first_seen": "2026-12-08",
+   "last_day": "2027-05-07",
+   "leg": "Flight YVR to YYZ",
+   "leg_cost": "$190-400",
+   "nights": 5,
+   "origin": "Toronto",
+   "pickup": "20 Apr - 7 May 27",
+   "rate": 1.0,
+   "route": "Toronto to Vancouver",
+   "score": 25,
+   "texted": false,
+   "tier": "log",
+   "when": "Pick up Apr 20 to May 7",
+   "why": "Costs ~$485 a night all-in \u00b7 rushed: 5 nights for ~4,400 km \u00b7 winter roads"
+  },
+  "RLC133357": {
+   "allin_high": 2633.4,
+   "allin_low": 2213.4,
+   "company": "Imoova",
+   "cost": {
+    "cpn": 35.0,
+    "dc": "free",
+    "dp": 2,
+    "fuel": 1744.4,
+    "n": 5,
+    "paid": {
+     "campgrounds": 5,
+     "free": 1,
+     "mix": 3
+    },
+    "rv": 54.0,
+    "th": 400,
+    "tl": 190
+   },
+   "currency": "CAD",
+   "destination": "Vancouver",
+   "first_seen": "2026-12-08",
+   "last_day": "2027-05-07",
+   "leg": "Flight YVR to YYZ",
+   "leg_cost": "$190-400",
+   "nights": 5,
+   "origin": "Toronto",
+   "pickup": "20 Apr - 7 May 27",
+   "rate": 1.0,
+   "route": "Toronto to Vancouver",
+   "score": 25,
+   "texted": false,
+   "tier": "log",
+   "when": "Pick up Apr 20 to May 7",
+   "why": "Costs ~$485 a night all-in \u00b7 rushed: 5 nights for ~4,400 km \u00b7 winter roads"
+  },
+  "RLC133358": {
+   "allin_high": 2633.4,
+   "allin_low": 2213.4,
+   "company": "Imoova",
+   "cost": {
+    "cpn": 35.0,
+    "dc": "free",
+    "dp": 2,
+    "fuel": 1744.4,
+    "n": 5,
+    "paid": {
+     "campgrounds": 5,
+     "free": 1,
+     "mix": 3
+    },
+    "rv": 54.0,
+    "th": 400,
+    "tl": 190
+   },
+   "currency": "CAD",
+   "destination": "Vancouver",
+   "first_seen": "2026-12-08",
+   "last_day": "2027-05-07",
+   "leg": "Flight YVR to YYZ",
+   "leg_cost": "$190-400",
+   "nights": 5,
+   "origin": "Toronto",
+   "pickup": "20 Apr - 7 May 27",
+   "rate": 1.0,
+   "route": "Toronto to Vancouver",
+   "score": 25,
+   "texted": false,
+   "tier": "log",
+   "when": "Pick up Apr 20 to May 7",
+   "why": "Costs ~$485 a night all-in \u00b7 rushed: 5 nights for ~4,400 km \u00b7 winter roads"
+  },
+  "RLC133362": {
+   "allin_high": 3365.088,
+   "allin_low": 2905.088,
+   "company": "Imoova",
+   "cost": {
+    "cpn": 35.0,
+    "dc": "free",
+    "dp": 2,
+    "fuel": 2286.09,
+    "n": 5,
+    "paid": {
+     "campgrounds": 5,
+     "free": 1,
+     "mix": 3
+    },
+    "rv": 54.0,
+    "th": 495,
+    "tl": 265
+   },
+   "currency": "CAD",
+   "destination": "Vancouver",
+   "first_seen": "2026-12-08",
+   "last_day": "2027-05-07",
+   "leg": "Flight YVR to YHZ",
+   "leg_cost": "$260-500",
+   "nights": 5,
+   "origin": "Halifax",
+   "pickup": "20 Apr - 7 May 27",
+   "rate": 1.0,
+   "route": "Halifax to Vancouver",
+   "score": 29,
+   "texted": false,
+   "tier": "log",
+   "when": "Pick up Apr 20 to May 7",
+   "why": "Costs ~$627 a night all-in \u00b7 rushed: 5 nights for ~5,538 km"
+  },
+  "RLC133363": {
+   "allin_high": 3365.088,
+   "allin_low": 2905.088,
+   "company": "Imoova",
+   "cost": {
+    "cpn": 35.0,
+    "dc": "free",
+    "dp": 2,
+    "fuel": 2286.09,
+    "n": 5,
+    "paid": {
+     "campgrounds": 5,
+     "free": 1,
+     "mix": 3
+    },
+    "rv": 54.0,
+    "th": 495,
+    "tl": 265
+   },
+   "currency": "CAD",
+   "destination": "Vancouver",
+   "first_seen": "2026-12-08",
+   "last_day": "2027-05-07",
+   "leg": "Flight YVR to YHZ",
+   "leg_cost": "$260-500",
+   "nights": 5,
+   "origin": "Halifax",
+   "pickup": "20 Apr - 7 May 27",
+   "rate": 1.0,
+   "route": "Halifax to Vancouver",
+   "score": 29,
+   "texted": false,
+   "tier": "log",
+   "when": "Pick up Apr 20 to May 7",
+   "why": "Costs ~$627 a night all-in \u00b7 rushed: 5 nights for ~5,538 km"
+  },
+  "RLC133364": {
+   "allin_high": 3365.088,
+   "allin_low": 2905.088,
+   "company": "Imoova",
+   "cost": {
+    "cpn": 35.0,
+    "dc": "free",
+    "dp": 2,
+    "fuel": 2286.09,
+    "n": 5,
+    "paid": {
+     "campgrounds": 5,
+     "free": 1,
+     "mix": 3
+    },
+    "rv": 54.0,
+    "th": 495,
+    "tl": 265
+   },
+   "currency": "CAD",
+   "destination": "Vancouver",
+   "first_seen": "2026-12-08",
+   "last_day": "2027-05-07",
+   "leg": "Flight YVR to YHZ",
+   "leg_cost": "$260-500",
+   "nights": 5,
+   "origin": "Halifax",
+   "pickup": "20 Apr - 7 May 27",
+   "rate": 1.0,
+   "route": "Halifax to Vancouver",
+   "score": 29,
+   "texted": false,
+   "tier": "log",
+   "when": "Pick up Apr 20 to May 7",
+   "why": "Costs ~$627 a night all-in \u00b7 rushed: 5 nights for ~5,538 km"
   }
  },
  "site_checks": {
@@ -1218,6 +1434,12 @@
    "canadream_elmonte": 1,
    "fraserway": 1,
    "imoova": 1
+  },
+  "2026-12-08": {
+   "canadream": 1,
+   "canadream_elmonte": 1,
+   "fraserway": 1,
+   "imoova": 1
   }
  },
  "slots_done": {
@@ -1258,6 +1480,9 @@
    "daily"
   ],
   "2026-12-07": [
+   "daily"
+  ],
+  "2026-12-08": [
    "daily"
   ]
  },
