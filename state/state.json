@@ -13,7 +13,7 @@
   "imoova": 0
  },
  "last_checkin": null,
- "last_run": "2026-12-12T01:06:59-07:00",
+ "last_run": "2026-12-12T22:35:33-07:00",
  "season_sent": {},
  "seen": {
   "CD-east-to-west-spring-special": {
@@ -357,6 +357,28 @@
    "pickup": "C Medium Up to 21 days Until May 10, 2027 $99/night 5,500 km Vancouver to Toron",
    "rate": 99.0,
    "route": "Vancouver to Montreal",
+   "score": 24,
+   "texted": false,
+   "tier": "log",
+   "when": "Pick-up dates not listed",
+   "why": "Winter roads"
+  },
+  "FW-8c55eec16b": {
+   "allin_high": null,
+   "allin_low": null,
+   "company": "Fraserway",
+   "cost": null,
+   "currency": "not listed",
+   "destination": "Toronto",
+   "first_seen": "2026-12-12",
+   "last_day": "2027-01-11",
+   "leg": "Flight YYZ to YVR",
+   "leg_cost": "$280-590",
+   "nights": null,
+   "origin": "Vancouver",
+   "pickup": "C Large Up to 21 days Until May 8, 2027 $99/night 5,000 km Vancouver to Toronto",
+   "rate": 99.0,
+   "route": "Vancouver to Toronto",
    "score": 24,
    "texted": false,
    "tier": "log",
@@ -1428,6 +1450,222 @@
    "tier": "log",
    "when": "Pick up Dec 9 to Jan 6",
    "why": "Costs ~$328 a night all-in \u00b7 winter roads"
+  },
+  "RLC133651": {
+   "allin_high": 2930.34,
+   "allin_low": 2450.34,
+   "company": "Imoova",
+   "cost": {
+    "cpn": 35.0,
+    "dc": "free",
+    "dp": 2,
+    "fuel": 1749.4,
+    "n": 14,
+    "paid": {
+     "campgrounds": 14,
+     "free": 3,
+     "mix": 7
+    },
+    "rv": 155.94,
+    "th": 460,
+    "tl": 220
+   },
+   "currency": "USD",
+   "destination": "Vancouver",
+   "first_seen": "2026-12-12",
+   "last_day": "2027-04-29",
+   "leg": "Flight YVR to YYZ",
+   "leg_cost": "$220-460",
+   "nights": 14,
+   "origin": "Toronto",
+   "pickup": "25 Mar - 29 Apr 27",
+   "rate": 1.0,
+   "route": "Toronto to Vancouver",
+   "score": 58,
+   "texted": false,
+   "tier": "digest",
+   "when": "Pick up Mar 25 to Apr 29",
+   "why": "Costs ~$192 a night all-in \u00b7 winter roads"
+  },
+  "RLC133653": {
+   "allin_high": 2930.34,
+   "allin_low": 2450.34,
+   "company": "Imoova",
+   "cost": {
+    "cpn": 35.0,
+    "dc": "free",
+    "dp": 2,
+    "fuel": 1749.4,
+    "n": 14,
+    "paid": {
+     "campgrounds": 14,
+     "free": 3,
+     "mix": 7
+    },
+    "rv": 155.94,
+    "th": 460,
+    "tl": 220
+   },
+   "currency": "USD",
+   "destination": "Vancouver",
+   "first_seen": "2026-12-12",
+   "last_day": "2027-04-29",
+   "leg": "Flight YVR to YYZ",
+   "leg_cost": "$220-460",
+   "nights": 14,
+   "origin": "Toronto",
+   "pickup": "25 Mar - 29 Apr 27",
+   "rate": 1.0,
+   "route": "Toronto to Vancouver",
+   "score": 58,
+   "texted": false,
+   "tier": "digest",
+   "when": "Pick up Mar 25 to Apr 29",
+   "why": "Costs ~$192 a night all-in \u00b7 winter roads"
+  },
+  "RLC133655": {
+   "allin_high": 3127.508,
+   "allin_low": 2507.508,
+   "company": "Imoova",
+   "cost": {
+    "cpn": 35.0,
+    "dc": "free",
+    "dp": 2,
+    "fuel": 1686.57,
+    "n": 14,
+    "paid": {
+     "campgrounds": 14,
+     "free": 3,
+     "mix": 7
+    },
+    "rv": 155.94,
+    "th": 590,
+    "tl": 280
+   },
+   "currency": "USD",
+   "destination": "Vancouver",
+   "first_seen": "2026-12-12",
+   "last_day": "2027-04-29",
+   "leg": "Flight YVR to YYZ",
+   "leg_cost": "$280-590",
+   "nights": 14,
+   "origin": "Toronto",
+   "pickup": "12 Dec - 29 Apr 27",
+   "rate": 1.0,
+   "route": "Toronto to Vancouver",
+   "score": 56,
+   "texted": false,
+   "tier": "digest",
+   "when": "Pick up Dec 12 to Apr 29",
+   "why": "Costs ~$201 a night all-in \u00b7 winter roads"
+  },
+  "RLC133657": {
+   "allin_high": 3535.74,
+   "allin_low": 3055.74,
+   "company": "Imoova",
+   "cost": {
+    "cpn": 35.0,
+    "dc": "free",
+    "dp": 2,
+    "fuel": 2284.8,
+    "n": 14,
+    "paid": {
+     "campgrounds": 14,
+     "free": 3,
+     "mix": 7
+    },
+    "rv": 155.94,
+    "th": 495,
+    "tl": 255
+   },
+   "currency": "USD",
+   "destination": "Vancouver",
+   "first_seen": "2026-12-12",
+   "last_day": "2027-04-29",
+   "leg": "Flight YVR to YUL",
+   "leg_cost": "$260-500",
+   "nights": 14,
+   "origin": "Montreal",
+   "pickup": "25 Mar - 29 Apr 27",
+   "rate": 1.0,
+   "route": "Montreal to Vancouver",
+   "score": 47,
+   "texted": false,
+   "tier": "digest",
+   "when": "Pick up Mar 25 to Apr 29",
+   "why": "Costs ~$235 a night all-in \u00b7 winter roads"
+  },
+  "RLC133659": {
+   "allin_high": 3190.74,
+   "allin_low": 2710.74,
+   "company": "Imoova",
+   "cost": {
+    "cpn": 35.0,
+    "dc": "free",
+    "dp": 2,
+    "fuel": 1939.8,
+    "n": 14,
+    "paid": {
+     "campgrounds": 14,
+     "free": 3,
+     "mix": 7
+    },
+    "rv": 155.94,
+    "th": 495,
+    "tl": 255
+   },
+   "currency": "USD",
+   "destination": "Vancouver",
+   "first_seen": "2026-12-12",
+   "last_day": "2027-04-29",
+   "leg": "Flight YVR to YUL",
+   "leg_cost": "$260-500",
+   "nights": 14,
+   "origin": "Montreal",
+   "pickup": "25 Mar - 29 Apr 27",
+   "rate": 1.0,
+   "route": "Montreal to Vancouver",
+   "score": 52,
+   "texted": false,
+   "tier": "digest",
+   "when": "Pick up Mar 25 to Apr 29",
+   "why": "Costs ~$211 a night all-in \u00b7 winter roads"
+  },
+  "RLC133661": {
+   "allin_high": 3190.74,
+   "allin_low": 2710.74,
+   "company": "Imoova",
+   "cost": {
+    "cpn": 35.0,
+    "dc": "free",
+    "dp": 2,
+    "fuel": 1939.8,
+    "n": 14,
+    "paid": {
+     "campgrounds": 14,
+     "free": 3,
+     "mix": 7
+    },
+    "rv": 155.94,
+    "th": 495,
+    "tl": 255
+   },
+   "currency": "USD",
+   "destination": "Vancouver",
+   "first_seen": "2026-12-12",
+   "last_day": "2027-04-29",
+   "leg": "Flight YVR to YUL",
+   "leg_cost": "$260-500",
+   "nights": 14,
+   "origin": "Montreal",
+   "pickup": "25 Mar - 29 Apr 27",
+   "rate": 1.0,
+   "route": "Montreal to Vancouver",
+   "score": 52,
+   "texted": false,
+   "tier": "digest",
+   "when": "Pick up Mar 25 to Apr 29",
+   "why": "Costs ~$211 a night all-in \u00b7 winter roads"
   }
  },
  "site_checks": {
@@ -1526,6 +1764,12 @@
    "canadream_elmonte": 1,
    "fraserway": 1,
    "imoova": 1
+  },
+  "2026-12-12": {
+   "canadream": 1,
+   "canadream_elmonte": 1,
+   "fraserway": 1,
+   "imoova": 1
   }
  },
  "slots_done": {
@@ -1572,6 +1816,9 @@
    "daily"
   ],
   "2026-12-09": [
+   "daily"
+  ],
+  "2026-12-12": [
    "daily"
   ]
  },
