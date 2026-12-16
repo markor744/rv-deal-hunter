@@ -13,7 +13,7 @@
   "imoova": 0
  },
  "last_checkin": null,
- "last_run": "2026-12-15T05:33:01-07:00",
+ "last_run": "2026-12-15T23:57:00-07:00",
  "season_sent": {},
  "seen": {
   "CD-east-to-west-spring-special": {
@@ -1776,6 +1776,12 @@
    "canadream_elmonte": 1,
    "fraserway": 1,
    "imoova": 1
+  },
+  "2026-12-15": {
+   "canadream": 1,
+   "canadream_elmonte": 1,
+   "fraserway": 1,
+   "imoova": 1
   }
  },
  "slots_done": {
@@ -1828,6 +1834,9 @@
    "daily"
   ],
   "2026-12-13": [
+   "daily"
+  ],
+  "2026-12-15": [
    "daily"
   ]
  },
