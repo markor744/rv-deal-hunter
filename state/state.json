@@ -13,7 +13,7 @@
   "imoova": 0
  },
  "last_checkin": null,
- "last_run": "2026-12-16T15:58:03-07:00",
+ "last_run": "2026-12-17T11:57:09-07:00",
  "season_sent": {},
  "seen": {
   "CD-east-to-west-spring-special": {
@@ -1666,6 +1666,42 @@
    "tier": "digest",
    "when": "Pick up Mar 25 to Apr 29",
    "why": "Costs ~$211 a night all-in \u00b7 winter roads"
+  },
+  "RLC133853": {
+   "allin_high": 2185.50772,
+   "allin_low": 1685.50772,
+   "company": "Imoova",
+   "cost": {
+    "cpn": 35.0,
+    "dc": "free",
+    "dp": 2,
+    "fuel": 946.99,
+    "n": 5,
+    "paid": {
+     "campgrounds": 5,
+     "free": 1,
+     "mix": 3
+    },
+    "rv": 143.52,
+    "th": 530,
+    "tl": 280
+   },
+   "currency": "USD",
+   "destination": "Denver",
+   "first_seen": "2026-12-17",
+   "last_day": "2027-01-20",
+   "leg": "Flight DEN to YVR",
+   "leg_cost": "$280-530",
+   "nights": 5,
+   "origin": "Seattle",
+   "pickup": "16 Dec - 20 Jan 27",
+   "rate": 1.0,
+   "route": "Seattle to Denver",
+   "score": 28,
+   "texted": false,
+   "tier": "log",
+   "when": "Pick up by Jan 20",
+   "why": "Costs ~$387 a night all-in \u00b7 rushed: 5 nights for ~2,051 km \u00b7 winter mountain passes"
   }
  },
  "site_checks": {
@@ -1788,6 +1824,12 @@
    "canadream_elmonte": 1,
    "fraserway": 1,
    "imoova": 1
+  },
+  "2026-12-17": {
+   "canadream": 1,
+   "canadream_elmonte": 1,
+   "fraserway": 1,
+   "imoova": 1
   }
  },
  "slots_done": {
@@ -1846,6 +1888,9 @@
    "daily"
   ],
   "2026-12-16": [
+   "daily"
+  ],
+  "2026-12-17": [
    "daily"
   ]
  },
